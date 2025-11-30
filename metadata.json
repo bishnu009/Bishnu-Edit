@@ -1,0 +1,7 @@
+{
+  "name": "Bishnu Edit",
+  "description": "Professional AI Photo Editor for background removal, background generation, and avatar creation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
